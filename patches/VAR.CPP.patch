@@ -1,0 +1,50 @@
+--- VAR.CPP
++++ VAR.CPP
+@@ -36,2 +36,4 @@
+ 
++#include "PPLD32.H"
++
+ #ifdef __BORLANDC__
+@@ -907,3 +909,8 @@
+             {
+-                case 1: strcpy(txt,countrydate(juliantodate(rvalue.values.vDATE)));
++                case 1: { char datebuf[9];
++                    if (ppl_date_text(rvalue.values.vDATE,datebuf,sizeof(datebuf))) {
++                        datebuf[2]=datebuf[5]='-';
++                        strcpy(txt,countrydate(datebuf));
++                    } else strcpy(txt,countrydate(juliantodate((unsigned)rvalue.values.vDATE)));
++                }
+                                                                           break;
+@@ -1086,3 +1093,3 @@
+             else
+-                values.vDATE = (unsigned int) ibin;
++                values.vDATE = (unsigned long) ibin;
+             break;
+@@ -1675,3 +1682,6 @@
+ 
+-    char * b = juliantodate(d.values.vDATE);
++    unsigned y,m,day;
++    if (ppl_date_parts(d.values.vDATE,&y,&m,&day))
++        return cVARVAL(vtINTEGER,(long)(o==6 ? y : o==0 ? m : day));
++    char * b = juliantodate((unsigned)d.values.vDATE);
+ 
+@@ -1930,3 +1940,3 @@
+         sizeArg(UNSIGNED);
+-        sizeArg(DATE);
++        case vtDATE: size = 2; break; /* legacy external size */
+         sizeArg(DDATE);
+@@ -1967,3 +1977,3 @@
+         sizeArg(UNSIGNED);
+-        sizeArg(DATE);
++        case vtDATE: size = 2; break; /* legacy external size */
+         sizeArg(DDATE);
+@@ -2025,3 +2035,3 @@
+         case vtDATE: case vtEDATE: case vtDDATE:
+-            dType = vtWORD;
++            dType = vtINTEGER;
+             break;
+@@ -2065,3 +2075,3 @@
+         case vtDATE: case vtEDATE:
+-            dType = vtWORD;
++            dType = vtINTEGER;
+             break;

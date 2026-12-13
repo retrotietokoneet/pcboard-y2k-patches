@@ -1,0 +1,29 @@
+--- DATESTR.C
++++ DATESTR.C
+@@ -14,5 +14,2 @@
+ 
+-#include <system.h>
+-#include <screen.h>
+-
+ #ifdef __OS2__
+@@ -20,3 +17,2 @@
+ #else
+-  #include <model.h>
+   #ifdef _MSC_VER
+@@ -26,5 +22,9 @@
+   #endif
++  #include "model.h"
+ #endif
+ 
++#include "system.h"
++#include "screen.h"
+ 
++
+ /********************************************************************
+@@ -40,5 +40,3 @@
+   getsysdate(&SysDate);
+-  SysDate.Year -= (short) 1900;
+-  if (SysDate.Year >= 100)
+-    SysDate.Year -= (short) 100;
++  SysDate.Year %= 100;
+ 

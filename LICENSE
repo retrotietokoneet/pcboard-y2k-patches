@@ -1,0 +1,60 @@
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    ABOUT THE USE OF THIS DOCUMENT OR ABOUT THE WORKS AUTHORED UNDER
+    THIS LICENSE OR ANY OTHER WORKS PROVIDED BY YOU UNDER TERMS SIMILAR
+    TO THIS LICENSE. CREATIVE COMMONS BEARS NO LIABILITY RELATING TO THIS
+    DOCUMENT OR ANY WORKS PROVIDED TO YOU UNDER TERMS SIMILAR TO THIS
+    LICENSE, INCLUDING DIRECT, INDIRECT, CONSEQUENTIAL, INCIDENTAL, OR
+    PUNITIVE DAMAGES, EVEN IF NOTICE OF THEIR POSSIBILITY HAS BEEN
+    GIVEN.
+
+CC0 1.0 Universal Universal Dedication
+
+No Copyright
+
+    The person or entity that has associated this document (the
+    "Dedicant") with the specific work (the "Work") identified hereinafter
+    has dedicated the Work to the public domain by waiving all rights to
+    the Work worldwide under copyright law, including all related and
+    neighboring rights, to the extent possible under law. You can do
+    with the Work anything that copyright or related or neighboring laws
+    would otherwise permit, without any conditions or restrictions.
+
+    However, certain legal effects of this CC0 dedication may require
+    additional steps to take effect, and the Dedicant retains certain
+    rights and protections under applicable law, including rights under
+    trademark, privacy, and publicity law.
+
+    For more information, see:
+    http://creativecommons.org/publicdomain/zero/1.0/
+
+---
+
+This license applies to the following original material in this repository:
+
+- `patches/` — Python scripts that apply changes to a local PCBoard 15.3
+  v0.014 source tree.
+- `build/` — Bash and Python build and test scripts.
+- `README.md`, `NOTICE.md` — this documentation.
+- `tests/` — test fixtures and test runners that use synthetic data.
+
+This license does NOT apply to:
+
+- Fragments of PCBoard 15.3 v0.014 source code that appear as anchors in
+  the patch scripts (the `old` text in `replace_once` calls). Those
+  fragments are derived from the proprietary PCBoard 15.3 source and are
+  subject to the original PCBoard 15.3 license terms, which the author
+  of these patches has not secured. See NOTICE.md.
+- The v0.014 source tree itself, which is not distributed in this
+  repository and which you must acquire separately.
+
+For the purpose of this license, the "Dedicant" is the author of these
+patches and build scripts. The Dedicant waives all copyright and
+neighboring rights in the original material listed above, to the fullest
+extent permitted by law.

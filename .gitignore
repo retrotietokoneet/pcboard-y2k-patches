@@ -1,0 +1,23 @@
+# External build dependencies. These are downloaded or supplied by the
+# user and are not distributed in this repository. See README.md.
+
+# Pinned v0.014 source tree (pcboard15.3sourcev0.014.zip)
+src/PCBSRCV/
+src/LIB/
+
+# Borland C++ 3.1 and DOSBox-X, unpacked by scripts/setup.sh
+.work/
+.cache/
+
+# Build outputs: run directories, candidate executables, logs, maps.
+*.work/
+.work-*/
+*-run/
+*.OBJ
+*.EXE
+*.LOG
+*.MAP
+
+# Python
+__pycache__/
+*.pyc

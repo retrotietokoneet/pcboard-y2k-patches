@@ -1,0 +1,8 @@
+--- NEWSCR.CPP
++++ NEWSCR.CPP
+@@ -1414,3 +1414,4 @@
+ #if !defined(___SCAN___)
+-				*v->getVal(0,0,0) = tmp;
++				if (tmp.type == vtDATE) tmp.values.vDATE &= 65535UL;
++                *v->getVal(0,0,0) = tmp;
+ #endif

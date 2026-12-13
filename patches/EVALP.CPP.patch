@@ -1,0 +1,15 @@
+--- EVALP.CPP
++++ EVALP.CPP
+@@ -44,2 +44,4 @@
+ 
++#include "PPLD32.H"
++
+ #if defined(__BORLANDC__) || defined(__TURBOC__)
+@@ -1092,3 +1094,6 @@
+              case TOK_OP_DATE:
+-                  rp = new cVARVAL(vtDATE,getjuliandate());
++                  { struct date now; PCB_DATE32 serial=0;
++                    getdate(&now);
++                    pcb_date32_encode(now.da_year,now.da_mon,now.da_day,&serial);
++                    rp = new cVARVAL(vtDATE,serial); }
+                   break;

@@ -1,0 +1,7 @@
+--- VAR.HPP
++++ VAR.HPP
+@@ -155,3 +155,3 @@
+ typedef unsigned long   tUNSIGNED;
+-typedef uint            tDATE;          // DWT: changed from unsigned int to uint
++typedef unsigned long   tDATE;          // DWT: changed from unsigned int to uint
+ typedef uint            tEDATE;         // DWT: changed from unsigned int to uint
